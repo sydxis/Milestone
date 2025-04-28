@@ -72,3 +72,4 @@ Plugins/*/Intermediate/*
 
 # Cache files for the editor to use
 DerivedDataCache/*
+Content/KIC2/Level/L_NewBuildMap_BuiltDataBackup.uasset
